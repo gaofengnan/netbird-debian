@@ -1,13 +1,15 @@
-![GitHub Release](https://img.shields.io/github/v/release/dariogriffo/netbird-debian)
-![GitHub Release Date](https://img.shields.io/github/release-date/dariogriffo/netbird-debian)
+![GitHub Release](https://img.shields.io/github/v/release/gaofengnan/netbird-debian)
+![GitHub Release Date](https://img.shields.io/github/release-date/gaofengnan/netbird-debian)
 
 <img src="netbird-logo.png" alt="NetBird" width="210" align="right">
 
 # NetBird client for Debian and Ubuntu
 
+> Fork of [dariogriffo/netbird-debian](https://github.com/dariogriffo/netbird-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 This repository contains build scripts that produce **unofficial** Debian and
 Ubuntu packages (`.deb`) of the latest [NetBird](https://github.com/netbirdio/netbird)
-client release, hosted at [deb.griffo.io](https://deb.griffo.io).
+client release, hosted at [deb.gaofn.xyz](https://deb.gaofn.xyz).
 
 NetBird connects your machines into one private network over peer-to-peer
 WireGuard tunnels, with NAT traversal, relays when a direct path is
@@ -57,8 +59,9 @@ architectures are not built.
 
 ```sh
 sudo install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://deb.griffo.io/EA0F721D231FDD3A0A17B9AC7808B4DD62C41256.asc | sudo gpg --dearmor --yes -o /etc/apt/keyrings/deb.griffo.io.gpg
-echo "deb [signed-by=/etc/apt/keyrings/deb.griffo.io.gpg] https://deb.griffo.io/apt $(lsb_release -sc 2>/dev/null) main" | sudo tee /etc/apt/sources.list.d/deb.griffo.io.list
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.gpg -o /etc/apt/keyrings/deb.gaofn.xyz.gpg
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.sources -o /etc/apt/sources.list.d/deb.gaofn.xyz.sources
+# Debian 12 (bookworm): fetch deb.gaofn.xyz-bookworm.sources instead
 sudo apt update
 sudo apt install netbird
 ```
@@ -66,7 +69,7 @@ sudo apt install netbird
 ### Manual installation
 
 1. Download the `.deb` for your architecture from the
-   [Releases](https://github.com/dariogriffo/netbird-debian/releases) page.
+   [Releases](https://github.com/gaofengnan/netbird-debian/releases) page.
 2. Install it:
 
 ```sh

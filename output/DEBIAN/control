@@ -1,7 +1,7 @@
 Package: netbird
-Version: netbird_VERSION-BUILD_VERSION~griffo
+Version: netbird_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Section: net
 Priority: optional
 Homepage: https://netbird.io

@@ -1,5 +1,7 @@
 # netbird
 
+> Fork of [dariogriffo/netbird-debian](https://github.com/dariogriffo/netbird-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **The NetBird client: a WireGuard-based zero trust mesh network.**
 
 The package installs and starts `netbird.service` (the daemon). Then:

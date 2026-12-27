@@ -11,7 +11,7 @@
 # generated with `netbird completion <shell>`, run from the build host's own
 # architecture build (the target binary may not run here, e.g. arm64).
 #
-# Produces: netbird_<ver>-<build>~griffo_<arch>.deb
+# Produces: netbird_<ver>-<build>~gaofn_<arch>.deb
 #
 # Usage: ./build_debian.sh <netbird_version> <build_version> [amd64|arm64|i386|armhf|all]
 set -euo pipefail
@@ -89,8 +89,8 @@ build_architecture() {
     fetch "$build_arch"
     cp -r completions "$dir/completions"
 
-    # One package for every suite; ~griffo keeps it below a distro's own build.
-    FULL_VERSION="${netbird_VERSION}-${BUILD_VERSION}~griffo_${build_arch}"
+    # One package for every suite; ~gaofn keeps it below a distro's own build.
+    FULL_VERSION="${netbird_VERSION}-${BUILD_VERSION}~gaofn_${build_arch}"
     echo "  Building $FULL_VERSION"
 
     docker build . -t "netbird-$build_arch" \

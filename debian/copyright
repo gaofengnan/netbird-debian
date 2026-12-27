@@ -17,6 +17,7 @@ Comment: Server components, present in the orig tarball but not in the
 
 Files: debian/*
 Copyright: 2026 Dario Griffo <dariogriffo@gmail.com>
+ 2026 Fengnan Gao <gao.fengnan@gmail.com>
 License: MIT
 
 License: BSD-3-Clause
